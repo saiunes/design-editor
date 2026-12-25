@@ -6,6 +6,10 @@ Design one event poster, then turn it into a square announcement, a vertical sto
 
 Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
 
+![Night Shift thumbnail in the Design Editor with the design canvas, page thumbnail and style controls](https://github.com/user-attachments/assets/6eea378c-bda2-48fc-a992-73031173d95f)
+
+*Night Shift thumbnail in the Design Editor with the design canvas, page thumbnail and style controls.*
+
 ## Create a set of speaker cards
 
 1. Start with a square template. Place the portrait, speaker name and session title on separate layers.
@@ -13,7 +17,7 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 3. Connect the variable text to CSV columns and generate a card for each row.
 4. Use Smart Resize to make a vertical copy. Check line breaks and faces before downloading the set.
 
-## Tools and features
+## Online graphic design and animation tools
 
 | Task | What you can do |
 | --- | --- |
@@ -32,6 +36,20 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 
 > [!TIP]
 > All pages in one project share a canvas size. Keep the square and vertical versions as separate projects so you can revise either layout independently.
+
+## What you can make
+
+Create a YouTube thumbnail, event poster, social carousel or stream overlay. When a campaign needs different sizes, adapt a copy and check important text against the safe area.
+
+## Common questions
+
+### Can I create animated social graphics?
+
+Yes. Add elements to the timeline, set keyframes and preview the motion. Export a GIF or a supported video format after confirming the timing.
+
+### How do I make multiple designs from a spreadsheet?
+
+Prepare a CSV with a header row, connect fields to the design and generate variants. Preview long names and text before batch export.
 
 ---
 
