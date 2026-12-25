@@ -4,7 +4,7 @@
 
 Design one event poster, then turn it into a square announcement, a vertical story and a set of speaker cards. The browser-based graphic design editor keeps text, images and shapes editable across pages.
 
-Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
+You can use **SAIUNES** Design Editor for free in your browser.
 
 ![Night Shift thumbnail in the Design Editor with the design canvas, page thumbnail and style controls](https://github.com/user-attachments/assets/6eea378c-bda2-48fc-a992-73031173d95f)
 
